@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="icon" href="image/images.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Pokédex</h1>
+    </header>
+
+    <main>
+        <div class="controls">
+            <label for="generation-select">Selecione a Geração:</label>
+            <select id="generation-select"></select>
+        </div>
+
+        <div id="loading">Carregando...</div>
+        <div id="characters-container">
+            </div>
+
+        <div id="pagination-controls">
+            <button id="prev-button" disabled>Anterior</button>
+            <button id="next-button" disabled>Próximo</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Dados de pokemons via <a href="https://pokeapi.co/" target="_blank">PokéAPI</a></p>
+    </footer>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <div id="modal-body">
+          </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
